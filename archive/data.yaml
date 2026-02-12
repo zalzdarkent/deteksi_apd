@@ -1,0 +1,19 @@
+names:
+- Gloves
+- NO-Gloves
+- Goggles
+- NO-Goggles
+- Hardhat
+- NO-Hardhat
+- Mask
+- NO-Mask
+nc: 8
+roboflow:
+  license: CC BY 4.0
+  project: personal-protective-equipment-combined-model
+  url: https://universe.roboflow.com/roboflow-universe-projects/personal-protective-equipment-combined-model/dataset/4
+  version: 4
+  workspace: roboflow-universe-projects
+test: ./test/images
+train: ./train/images
+val: ./valid/images
